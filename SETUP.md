@@ -1,10 +1,14 @@
-# Leonida Field Guide 5.0
-Unofficial GTA VI single-player companion. The Fixer offers rule-based offline recommendations; AI and server backups require separate backend hosting.
+# Leonida Field Guide V6
+
+Open the GitHub Pages app at https://anonexflashhood.github.io/leonida-field-guide/. On iPhone, open it in Safari and use Share > Add to Home Screen. Load online first for offline caching.
+
+## Progress
+Select My Playthrough, set your active chapter and story/console progress, then save. The 100% Tracker shows credit for fully satisfied targets using the published weights. It is not a live game percentage. Collection checkboxes do not automatically increase manual totals; adopt the tracked count when helpful.
+
+The app uses browser-local storage. It can migrate supported V5 status, counters, notes, equipment, and named profiles on the same browser origin; old V5 storage is retained. Export all playthroughs periodically and import the JSON on another device. Imports create separate copies. No account sync, live game connection, server storage, or AI backend is deployed.
+
+## Data notes
+The 35 official requirements were verified against GTA Base and PowerPyx on 2027-01-01. Existing route, missables, achievements, named equipment, and collection categories are retained as reference data, not an exhaustive verified encyclopedia. Numbered catalogue slots are personal placeholders. Verify community-reported deadlines and locations with the linked guides. Personal garage build comparisons use user-entered statistics.
 
 ## Publish
-Enable GitHub Pages under Settings > Pages > Deploy from a branch > main > /(root). Visit the published HTTPS site in Safari and choose Share > Add to Home Screen. Open it online initially so the service worker can cache the files. Export progress regularly via Settings; local storage is not cloud synchronization.
-
-The game data includes guide-derived and unverified entries; see source links and warnings in the app. Do not rely on the guide alone for irreversible choices. No live game/save integration.
-
-## AI
-The separate V5 download contains the Python backend and full setup instructions. GitHub Pages cannot run Python. Never commit API keys, server access tokens, or personal backup data. Host the backend separately over HTTPS before enabling online mode. No AI server is currently deployed.
+GitHub Pages serves main /(root). index.html includes the UI, data, and application logic; sw.js maintains offline caching. Keep personal backups and API keys out of the repository.
